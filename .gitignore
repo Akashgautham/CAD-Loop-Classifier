@@ -1,0 +1,5 @@
+cad_ml312/
+__pycache__/
+*.pth
+*.pyd
+*.dll
